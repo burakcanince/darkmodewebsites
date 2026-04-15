@@ -1,0 +1,311 @@
+export interface Frame {
+  id: number
+  image: string
+  link: string
+  defaultPos: { x: number; y: number; w: number; h: number }
+  mediaSize: number,
+  siteName: string,
+  badge?: string
+}
+
+export const initialFrames: Frame[] = [
+  {
+    id: 1,
+    siteName: "Spotify",
+    image: "/assets/spotify.png",
+    link: "https://open.spotify.com/",
+    defaultPos: { x: 0, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 2,
+    siteName: "CodePen",
+    image: "/assets/codepen.png",
+    link: "https://codepen.io/",
+    defaultPos: { x: 4, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 3,
+    siteName: "Codesandbox",
+    image: "/assets/codesandbox.png",
+    link: "https://codesandbox.io/",
+    defaultPos: { x: 8, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 4,
+    siteName: "Framer",
+    image: "/assets/framer.png",
+    link: "https://framer.com/",
+    defaultPos: { x: 0, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 5,
+    siteName: "Replit",
+    image: "/assets/replit.png",
+    link: "https://replit.com/",
+    defaultPos: { x: 4, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 6,
+    siteName: "Bun",
+    image: "/assets/bun.png",
+    link: "https://bun.sh/",
+    defaultPos: { x: 8, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 7,
+    siteName: "ChainGPT",
+    image: "/assets/chaingpt.png",
+    link: "https://chaingpt.org/",
+    defaultPos: { x: 0, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 8,
+    siteName: "Wander",
+    image: "/assets/wander.png",
+    link: "https://wander.com/",
+    defaultPos: { x: 4, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 9,
+    siteName: "Auth0",
+    image: "/assets/auth0.png",
+    link: "https://auth0.com/",
+    defaultPos: { x: 8, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  }
+]
+
+export const secondFrames: Frame[] = [
+  {
+    id: 10,
+    siteName: "Darkroom",
+    image: "/assets/darkroom.png",
+    link: "https://darkroom.com/",
+    defaultPos: { x: 0, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 11,
+    siteName: "Remix",
+    image: "/assets/remix-run.png",
+    link: "https://remix.run/",
+    defaultPos: { x: 4, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 12,
+    siteName: "Plotly",
+    image: "/assets/plotly.png",
+    link: "https://plotly.com/",
+    defaultPos: { x: 8, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 13,
+    siteName: "Cosmos",
+    image: "/assets/cosmos-so.png",
+    link: "https://www.cosmos.so/",
+    defaultPos: { x: 0, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 14,
+    siteName: "Hello Hello",
+    image: "/assets/hellohello.png",
+    link: "https://www.hellohello.is/",
+    defaultPos: { x: 4, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 15,
+    siteName: "Visual Soldiers",
+    image: "/assets/visualsoldiers.png",
+    link: "https://visualsoldiers.com/",
+    defaultPos: { x: 8, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 16,
+    siteName: "Duckbill Cookies",
+    image: "/assets/duckbillcookies.png",
+    link: "https://www.duckbillcookies.com.br/",
+    defaultPos: { x: 0, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 17,
+    siteName: "Mysta Electric",
+    image: "/assets/mystaelectric.png",
+    link: "https://www.mystaelectric.com/",
+    defaultPos: { x: 4, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 18,
+    siteName: "Tidal",
+    image: "/assets/tidal.png",
+    link: "https://tidal.com/",
+    defaultPos: { x: 8, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  }
+]
+
+export const thirdFrames: Frame[] = [
+  {
+    id: 19,
+    siteName: "WiseSlang",
+    image: "/assets/wiseslang.png",
+    link: "https://wiseslang.com/",
+    defaultPos: { x: 0, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 20,
+    siteName: "Superhuman",
+    image: "/assets/superhuman.png",
+    link: "https://superhuman.com/",
+    defaultPos: { x: 4, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 21,
+    siteName: "Raycast",
+    image: "/assets/raycast.png",
+    link: "https://www.raycast.com/",
+    defaultPos: { x: 8, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 22,
+    siteName: "Linear",
+    image: "/assets/linear.png",
+    link: "https://linear.app/",
+    defaultPos: { x: 0, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 23,
+    siteName: "Polygon Technology",
+    image: "/assets/polygon-technology.png",
+    link: "https://polygon.technology/",
+    defaultPos: { x: 4, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 24,
+    siteName: "Imotion Factory",
+    image: "/assets/imotion-factory.png",
+    link: "https://imotion-factory.com/",
+    defaultPos: { x: 8, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 25,
+    siteName: "Verge",
+    image: "/assets/verge.png",
+    link: "https://www.theverge.com/",
+    defaultPos: { x: 0, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 26,
+    siteName: "DopeGood",
+    image: "/assets/dopegood.png",
+    link: "https://dopegood.com/",
+    defaultPos: { x: 4, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 27,
+    siteName: "Carbon",
+    image: "/assets/carbon.png",
+    link: "https://carbon.now.sh/",
+    defaultPos: { x: 8, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  }
+]
+
+export const fourthFrames: Frame[] = [
+  {
+    id: 28,
+    siteName: "Overwolf",
+    image: "/assets/overwolf.png",
+    link: "https://overwolf.com/",
+    defaultPos: { x: 0, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 29,
+    siteName: "Hyper",
+    image: "/assets/hyper.png",
+    link: "https://hyper.is/",
+    defaultPos: { x: 4, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 30,
+    siteName: "Vinicius Siega",
+    image: "/assets/viniciussiega.png",
+    link: "https://viniciussiega.com/",
+    defaultPos: { x: 8, y: 0, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 31,
+    siteName: "Beehiiv",
+    image: "/assets/beehiiv.png",
+    link: "https://beehiiv.com/",
+    defaultPos: { x: 0, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 32,
+    siteName: "Grok",
+    image: "/assets/grok.png",
+    link: "https://x.ai/",
+    defaultPos: { x: 4, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 33,
+    siteName: "Speechify",
+    image: "/assets/speechify.png",
+    link: "https://speechify.com/",
+    defaultPos: { x: 8, y: 4, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 34,
+    siteName: "Drive Capital",
+    image: "/assets/drivecapital.png",
+    link: "https://drivecapital.com/",
+    defaultPos: { x: 0, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+  },
+  {
+    id: 35,
+    siteName: "Studio BE4",
+    image: "/assets/studiobe4.png",
+    link: "https://studiobe4.it/",
+    defaultPos: { x: 4, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+	badge: "new"
+  },
+  {
+    id: 36,
+    siteName: "Rybbit",
+    image: "/assets/rybbit.png",
+    link: "https://rybbit.io/",
+    defaultPos: { x: 8, y: 8, w: 4, h: 4 },
+    mediaSize: 1,
+    badge: "new"
+  }
+]
